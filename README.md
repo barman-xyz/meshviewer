@@ -1,4 +1,7 @@
 # Mesh Viewer
+
+> **Note (fork):** This fork adds batch/folder import, playlist navigation, STL support, and viewer background controls.  
+> PR: https://github.com/RBFraphael/meshviewer/pull/22 · Installable Linux build: https://github.com/barman-xyz/meshviewer/releases/tag/v1.2.0
 A simple, easy to use, 3D file viewer for Linux, macOS and Windows, built using Electron and ThreeJS.
 
 ![Meshviewer Preview](https://raw.githubusercontent.com/RBFraphael/meshviewer/master/preview.gif)
