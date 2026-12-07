@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.2.0] - 2026-12-07
 
 ### Added
 - Open multiple 3D files at once (File > Open Files...).
